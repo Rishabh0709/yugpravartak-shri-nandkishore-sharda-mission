@@ -242,7 +242,7 @@ body.gallery-page.gallery-modal-open {
     right: 10px;
     bottom: 10px;
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
     pointer-events: none;
 }
 

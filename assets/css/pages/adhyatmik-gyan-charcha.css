@@ -84,6 +84,7 @@
     font-size: .88rem;
     line-height: 1.55;
     color: var(--ink-muted);
+    text-align: center;
 }
 
 /* ---- points list ---- */
