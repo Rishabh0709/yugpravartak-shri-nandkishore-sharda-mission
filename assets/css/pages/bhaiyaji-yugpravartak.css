@@ -73,56 +73,6 @@
         .yug-section--sadhna { background: var(--bg-wash);}
         .yug-section--legacy { background: var(--bg);}
 
-        .yug-grid {
-            display: grid;
-            grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
-            gap: clamp(30px, 6vw, 76px);
-            align-items: start;
-        }
-
-        .yug-grid--reverse .yug-media {
-            order: 2;
-        }
-
-        .yug-media {
-            margin: 0;
-            overflow: hidden;
-            border: 1px solid rgba(198, 148, 53, .28);
-            border-radius: var(--radius-sm);
-            background: rgba(255, 250, 241, .72);
-            box-shadow: 0 24px 64px rgba(63, 45, 37, .13);
-        }
-
-        .yug-media img {
-            display: block;
-            width: 100%;
-            height: clamp(330px, 40vw, 560px);
-            object-fit: contain;
-        }
-
-        .yug-media--contain {
-            display: grid;
-            place-items: center;
-            padding: clamp(18px, 3vw, 34px);
-            background: rgba(255, 252, 246, .62);
-        }
-
-        .yug-media--contain img {
-            width: min(100%, 360px);
-            height: clamp(380px, 46vw, 560px);
-            object-fit: contain;
-            filter: drop-shadow(0 22px 34px rgba(63, 45, 37, .22));
-        }
-
-        .yug-media figcaption {
-            padding: 12px 16px 14px;
-            color: #6d5d53;
-            background: rgba(255, 250, 241, .92);
-            font-size: .92rem;
-            font-weight: 700;
-            line-height: 1.55;
-        }
-
         .yug-copy h2 {
             margin: 10px 0 20px;
             color: var(--hi-ink);
@@ -221,13 +171,6 @@
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
-            .yug-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .yug-grid--reverse .yug-media {
-                order: 0;
-            }
         }
 
         @media (max-width: 640px) {
@@ -244,11 +187,4 @@
                 scroll-margin-top: 126px;
             }
 
-            .yug-media img {
-                height: 360px;
-            }
-
-            .yug-media--contain img {
-                height: min(70vh, 430px);
-            }
         }

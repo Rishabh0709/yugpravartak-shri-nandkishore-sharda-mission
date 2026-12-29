@@ -59,8 +59,7 @@
     pointer-events: none;
 }
 
-.sadhna-place__header,
-.sadhna-place__row {
+.sadhna-place__header{
     position: relative;
     z-index: 1;
 }
@@ -83,58 +82,6 @@
 
 .sadhna-place__header .hi-kicker {
     margin: 0;
-}
-
-.sadhna-place__row {
-    display: grid;
-    grid-template-columns: minmax(300px, .92fr) minmax(0, 1fr);
-    gap: clamp(24px, 4.2vw, 58px);
-    align-items: center;
-}
-
-.sadhna-place__row--reverse {
-    grid-template-columns: minmax(0, 1fr) minmax(300px, .92fr);
-}
-
-.sadhna-place__row--reverse .sadhna-place__media {
-    order: 2;
-}
-
-.sadhna-place__row--reverse .sadhna-place__content {
-    order: 1;
-}
-
-.sadhna-place__media {
-    position: relative;
-    margin: 0;
-    overflow: hidden;
-    border: 1px solid rgba(198, 148, 53, .28);
-    border-radius: 24px;
-    background: var(--surface-warm);
-    box-shadow: 0 22px 48px rgba(75, 43, 29, .12);
-}
-
-.sadhna-place__media::after {
-    content: "";
-    position: absolute;
-    inset: 14px;
-    border: 1px solid rgba(255, 250, 242, .5);
-    border-radius: 16px;
-    pointer-events: none;
-}
-
-.sadhna-place__media img {
-    display: block;
-    width: 100%;
-    aspect-ratio: var(--ratio-card);
-    object-fit: contain;
-    filter: saturate(1.08) contrast(1.04) brightness(1.02);
-    transition: transform .5s ease, filter .5s ease;
-}
-
-.sadhna-place__media:hover img {
-    transform: scale(1.025);
-    filter: saturate(1.16) contrast(1.06) brightness(1.03);
 }
 
 .sadhna-place__content {
@@ -188,15 +135,6 @@
 }
 
 @media (max-width: 980px) {
-    .sadhna-place__row,
-    .sadhna-place__row--reverse {
-        grid-template-columns: 1fr;
-    }
-
-    .sadhna-place__row--reverse .sadhna-place__media,
-    .sadhna-place__row--reverse .sadhna-place__content {
-        order: initial;
-    }
 
     .sadhna-place__header {
         display: grid;
@@ -210,17 +148,8 @@
         border-radius: 24px;
     }
 
-    .sadhna-place__media {
-        border-radius: 18px;
-    }
-
-    .sadhna-place__media img {
-        aspect-ratio: 1.08 / 1;
-    }
-
     .sadhna-place__content {
         padding: 0;
     }
 }
-
 

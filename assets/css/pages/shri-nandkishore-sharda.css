@@ -103,93 +103,16 @@
         .bhaiya-journey--legacy { background: var(--bg);}
         .bhaiya-journey--honors { background: var(--bg-wash);}
 
-        .bhaiya-journey__grid {
-            display: grid;
-            grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
-            gap: clamp(28px, 5vw, 70px);
-            align-items: center;
-        }
-
-        .bhaiya-journey:nth-of-type(even) .bhaiya-journey__media {
-            order: 2;
-        }
-
-        .bhaiya-journey__media {
-            position: relative;
-            margin: 0;
-            overflow: hidden;
-            border: 1px solid rgba(198, 148, 53, .26);
-            border-radius: var(--radius-sm);
-            /* transparent, not a fixed color: this card sits on sections that
-               alternate --bg / --bg-wash, so a hardcoded fill would only
-               match one of the two and show as a mismatched patch on the
-               other. Only visible where --contain lets a portrait image
-               letterbox inside the box below. */
-            background: transparent;
-            box-shadow: 0 24px 60px rgba(63, 45, 37, .12);
-        }
-
-        .bhaiya-journey__media img {
-            display: block;
-            width: 100%;
-            height: clamp(330px, 38vw, 520px);
-            object-fit: cover;
-        }
-
-        .bhaiya-journey__media figcaption {
-            position: absolute;
-            right: 14px;
-            bottom: 14px;
-            left: 14px;
-            padding: 10px 14px;
-            border-radius: var(--radius-sm);
-            color: var(--surface-warm);
-            background: rgba(41, 29, 37, .74);
-            font-size: .9rem;
-            font-weight: 700;
-        }
-
         /* keeps the same landscape box as the base card, but shows the
            whole photo (letterboxed) instead of cropping into it -- for
            images whose subject doesn't survive a centred cover-crop
            (e.g. a portrait-ish symbol, or faces near the frame edge). */
-        .bhaiya-journey__media--contain img {
-            object-fit: contain;
-            background: transparent;
-        }
-
-        .bhaiya-journey__media--book {
-            display: grid;
-            place-items: center;
-            padding: clamp(12px, 2vw, 24px);
-            border-color: transparent;
-            background: transparent;
-            box-shadow: none;
-        }
 
         /* height follows each image's own aspect-ratio (set inline per
            image) instead of a fixed box -- a fixed height forced heavy
            letterboxing for images that aren't book-cover-shaped (the
            lotus symbol, the bhaiya_maa portrait), leaving a large gap
            between the visible picture and its caption below. */
-        .bhaiya-journey__media--book img {
-            width: min(100%, 380px);
-            max-height: 610px;
-            height: auto;
-            object-fit: contain;
-            filter: drop-shadow(0 22px 34px rgba(63, 45, 37, .24));
-        }
-
-        .bhaiya-journey__media--book figcaption {
-            position: static;
-            justify-self: stretch;
-            margin-top: 16px;
-            border: 1px solid rgba(198, 148, 53, .22);
-            border-radius: var(--radius-sm);
-            color: #3c243d;
-            background: rgba(255, 250, 241, .86);
-            text-align: center;
-        }
 
         .bhaiya-journey__copy {
             max-width: 760px;
@@ -349,13 +272,6 @@
         }
 
         @media (max-width: 980px) {
-            .bhaiya-journey__grid {
-                grid-template-columns: 1fr;
-            }
-
-            .bhaiya-journey:nth-of-type(even) .bhaiya-journey__media {
-                order: 0;
-            }
 
             .bhaiya-facts__grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -383,25 +299,4 @@
                 grid-template-columns: 1fr;
             }
 
-            .bhaiya-journey__media img {
-                height: 360px;
-            }
-
-            .bhaiya-journey__media--book {
-                padding: 22px;
-            }
-
-            .bhaiya-journey__media--book img {
-                width: min(100%, 300px);
-                height: min(70vh, 430px);
-            }
-
-            .bhaiya-journey__media figcaption {
-                position: static;
-                border-radius: 0;
-            }
-
-            .bhaiya-journey__media--book figcaption {
-                border-radius: var(--radius-sm);
-            }
         }

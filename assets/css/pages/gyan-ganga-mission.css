@@ -18,14 +18,7 @@
         .gyan-ganga-section--compact[aria-label]  { background: var(--bg); }
         .gyan-ganga-section--compact[aria-labelledby="community-support-title"] { background: var(--bg-wash); }
 
-        .gyan-ganga-split {
-            display: grid;
-            grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
-            gap: clamp(28px, 5vw, 64px);
-            align-items: center;
-        }
-
-        .gyan-ganga-media {
+        .gyan-ganga-books__figure {
             overflow: hidden;
             border: 1px solid rgba(198, 148, 53, .24);
             border-radius: var(--radius-sm);
@@ -33,14 +26,14 @@
             box-shadow: 0 22px 58px rgba(63, 45, 37, .08);
         }
 
-        .gyan-ganga-media img {
+        .gyan-ganga-books__figure img {
             display: block;
             width: 100%;
             min-height: 390px;
             object-fit: contain;
         }
 
-        .gyan-ganga-media figcaption {
+        .gyan-ganga-books__figure figcaption {
             padding: 16px 18px;
             color: #6a554e;
             font-size: .94rem;
@@ -276,7 +269,6 @@
         }
 
         @media (max-width: 980px) {
-            .gyan-ganga-split,
             .gyan-ganga-card-grid,
             .gyan-ganga-list-grid {
                 grid-template-columns: 1fr;
@@ -285,7 +277,7 @@
 
         @media (max-width: 640px) {
 
-            .gyan-ganga-media img {
+            .gyan-ganga-books__figure img {
                 min-height: 300px;
             }
         }

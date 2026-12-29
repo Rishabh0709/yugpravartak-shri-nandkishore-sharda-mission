@@ -103,52 +103,8 @@
         .madhu-journey--karuna { background: var(--bg-wash);}
         .madhu-journey--living { background: var(--bg);}
 
-        .madhu-journey__grid {
-            display: grid;
-            grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
-            gap: clamp(28px, 5vw, 70px);
-            align-items: center;
-        }
-
-        .madhu-journey:nth-of-type(even) .madhu-journey__media {
-            order: 2;
-        }
-
-        .madhu-journey__media {
-            position: relative;
-            margin: 0;
-            overflow: hidden;
-            border: 1px solid rgba(198, 148, 53, .26);
-            border-radius: var(--radius-sm);
-            background: var(--surface-warm);
-            box-shadow: 0 24px 60px rgba(63, 45, 37, .12);
-        }
-
-        .madhu-journey__media img {
-            display: block;
-            width: 100%;
-            height: clamp(330px, 38vw, 520px);
-            object-fit: contain;
-        }
-
         /* §gyan-jwala's photo is wide (AR ~1.78) — cover was cropping it
            inside the shared tall frame. Run it at its own ratio instead. */
-        #gyan-jwala .madhu-journey__media img {
-            height: auto;
-        }
-
-        .madhu-journey__media figcaption {
-            position: absolute;
-            right: 14px;
-            bottom: 14px;
-            left: 14px;
-            padding: 10px 14px;
-            border-radius: var(--radius-sm);
-            color: var(--surface-warm);
-            background: rgba(41, 29, 37, .74);
-            font-size: .9rem;
-            font-weight: 700;
-        }
 
         .madhu-journey__copy {
             max-width: 780px;
@@ -227,16 +183,6 @@
             }
         }
 
-        @media (max-width: 980px) {
-            .madhu-journey__grid {
-                grid-template-columns: 1fr;
-            }
-
-            .madhu-journey:nth-of-type(even) .madhu-journey__media {
-                order: 0;
-            }
-        }
-
         @media (max-width: 640px) {
             .madhu-hero {
                 padding-top: 48px;
@@ -254,12 +200,4 @@
                 grid-template-columns: 1fr;
             }
 
-            .madhu-journey__media img {
-                height: 360px;
-            }
-
-            .madhu-journey__media figcaption {
-                position: static;
-                border-radius: 0;
-            }
         }

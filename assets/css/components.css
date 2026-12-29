@@ -2941,3 +2941,62 @@ body.site {
     background: var(--accent);
     color: #fff;
 }
+
+/* ==========================================================
+   MEDIA SPLIT: the one image + text layout for story sections.
+   Grid:   media-split  media-split--start | --end   (image left / right)
+           + --portrait (4:5) or --object (book, emblem); default 3:2
+   Figure: media-split__figure  + --object | --whole  (never cropped)
+   Per photo, style="--focus: 50% 20%" moves the crop.
+   ========================================================== */
+.media-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(32px, 5vw, 64px);
+    align-items: start;
+}
+.media-split--portrait.media-split--start { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); }
+.media-split--portrait.media-split--end   { grid-template-columns: minmax(0, 1fr) minmax(0, 400px); }
+.media-split--object.media-split--start   { grid-template-columns: minmax(0, 320px) minmax(0, 1fr); }
+.media-split--object.media-split--end     { grid-template-columns: minmax(0, 1fr) minmax(0, 320px); }
+.media-split--start > .media-split__figure { order: -1; }
+.media-split--end   > .media-split__figure { order: 1; }
+
+.media-split__figure { margin: 0; min-width: 0; }
+.media-split__figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: var(--focus, 50% 30%);
+    border: 1px solid rgba(185, 138, 52, .3);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+}
+.media-split--portrait > .media-split__figure img { aspect-ratio: var(--ratio-portrait); }
+.media-split__figure--whole img,
+.media-split__figure--object img { aspect-ratio: auto !important; object-fit: contain; }
+.media-split__figure--object img {
+    max-width: 320px;
+    margin-inline: auto;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    filter: drop-shadow(0 18px 30px rgba(63, 45, 37, .22));
+}
+.media-split__figure figcaption {
+    margin-top: var(--sp-3);
+    color: var(--ink-muted);
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.55;
+    text-align: left;
+}
+.media-split__figure--object figcaption { text-align: center; }
+
+@media (max-width: 980px) {
+    .media-split.media-split { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }
+    .media-split > .media-split__figure { order: -1; width: 100%; justify-self: center; }
+    .media-split--portrait > .media-split__figure { max-width: 360px; }
+}

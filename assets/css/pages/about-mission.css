@@ -65,47 +65,6 @@
             border-top: 1px solid rgba(121, 43, 42, .08);
         }
 
-        .mission-chapter__grid {
-            display: grid;
-            grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
-            gap: clamp(28px, 5vw, 70px);
-            align-items: start;
-        }
-
-        .mission-chapter:nth-of-type(even) .mission-chapter__media {
-            order: 2;
-        }
-
-        .mission-chapter__media {
-            position: relative;
-            margin: 0;
-            overflow: hidden;
-            border: 1px solid rgba(198, 148, 53, .26);
-            border-radius: var(--radius-sm);
-            background: var(--surface-warm);
-            box-shadow: 0 24px 60px rgba(63, 45, 37, .12);
-        }
-
-        .mission-chapter__media img {
-            display: block;
-            width: 100%;
-            height: clamp(330px, 38vw, 520px);
-            object-fit: contain;
-        }
-
-        .mission-chapter__media figcaption {
-            position: absolute;
-            right: 14px;
-            bottom: 14px;
-            left: 14px;
-            padding: 10px 14px;
-            border-radius: var(--radius-sm);
-            color: var(--surface-warm);
-            background: rgba(41, 29, 37, .74);
-            font-size: .9rem;
-            font-weight: 700;
-        }
-
         .mission-chapter__copy {
             max-width: 780px;
         }
@@ -186,13 +145,6 @@
         }
 
         @media (max-width: 980px) {
-            .mission-chapter__grid {
-                grid-template-columns: 1fr;
-            }
-
-            .mission-chapter:nth-of-type(even) .mission-chapter__media {
-                order: 0;
-            }
 
             .mission-glance__grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -209,12 +161,4 @@
                 grid-template-columns: 1fr;
             }
 
-            .mission-chapter__media img {
-                height: 360px;
-            }
-
-            .mission-chapter__media figcaption {
-                position: static;
-                border-radius: 0;
-            }
         }

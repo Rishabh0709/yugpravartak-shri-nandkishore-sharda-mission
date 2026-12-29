@@ -55,17 +55,6 @@
 
         .vivekanand-section[aria-labelledby="sankalp-title"] { background: var(--bg); }
 
-        .vivekanand-grid {
-            display: grid;
-            grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
-            gap: clamp(38px, 6vw, 82px);
-            align-items: start;
-        }
-
-        .vivekanand-grid--reverse .vivekanand-media {
-            order: 2;
-        }
-
         .vivekanand-copy h2 {
             margin: 0 0 20px;
             color: var(--hi-ink);
@@ -83,24 +72,6 @@
 
         .vivekanand-copy strong {
             color: var(--hi-maroon);
-        }
-
-        .vivekanand-media {
-            overflow: hidden;
-            min-height: 420px;
-            border: 1px solid rgba(198, 148, 53, .24);
-            border-radius: var(--radius-sm);
-            background: #f7ead8;
-            box-shadow: 0 26px 70px rgba(82, 50, 34, .15);
-        }
-
-        .vivekanand-media img {
-            width: 100%;
-            height: 100%;
-            min-height: 420px;
-            object-fit: contain;
-            display: block;
-            filter: saturate(1.05) contrast(1.02);
         }
 
         .vivekanand-sankalp-grid {
@@ -193,25 +164,9 @@
 
         @media (max-width: 980px) {
 
-            .vivekanand-grid,
-            .vivekanand-grid--reverse {
-                grid-template-columns: 1fr;
-            }
-
-            .vivekanand-grid--reverse .vivekanand-media {
-                order: 0;
-            }
-
             .vivekanand-sankalp-grid,
             .vivekanand-stats {
                 grid-template-columns: 1fr;
             }
         }
 
-        @media (max-width: 640px) {
-
-            .vivekanand-media,
-            .vivekanand-media img {
-                min-height: 300px;
-            }
-        }
