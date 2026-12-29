@@ -614,27 +614,27 @@
         },
         "04-card": {
           "src": "assets/images/books/04-card.webp",
-          "altHi": "मृत्यु के बाद का अलौकिक संसार पुस्तक का स्थानापन्न आवरण",
+          "altHi": "मृत्यु के बाद का अलौकिक संसार पुस्तक का  आवरण",
           "altEn": ""
         },
         "06-card": {
           "src": "assets/images/books/06-card.webp",
-          "altHi": "माँ त्रिपुरसुन्दरी के लाडले चक्रधारी पुस्तक का स्थानापन्न आवरण",
+          "altHi": "माँ त्रिपुरसुन्दरी के लाडले चक्रधारी पुस्तक का  आवरण",
           "altEn": ""
         },
         "01-card-2": {
           "src": "assets/images/books/01-card.webp",
-          "altHi": "मणिद्वीप की एक दीपशिखा पुस्तक का स्थानापन्न आवरण",
+          "altHi": "मणिद्वीप की एक दीपशिखा पुस्तक का  आवरण",
           "altEn": ""
         },
         "03-card": {
           "src": "assets/images/books/03-card.webp",
-          "altHi": "सिद्धपीठ के ज्योतिपुरुष पुस्तक का स्थानापन्न आवरण",
+          "altHi": "सिद्धपीठ के ज्योतिपुरुष पुस्तक का  आवरण",
           "altEn": ""
         },
         "05-card": {
           "src": "assets/images/books/05-card.webp",
-          "altHi": "जगत्जननी माँ त्रिपुरसुन्दरी के लाडले पुस्तक का स्थानापन्न आवरण",
+          "altHi": "जगत्जननी माँ त्रिपुरसुन्दरी के लाडले पुस्तक का  आवरण",
           "altEn": ""
         }
       },
@@ -650,7 +650,7 @@
         },
         "08-card": {
           "src": "assets/images/sadhna-places/08-card.webp",
-          "altHi": "टेकरी माँ मंदिर की स्थानापन्न छवि",
+          "altHi": "टेकरी माँ मंदिर की  छवि",
           "altEn": ""
         },
         "03-card": {
@@ -660,13 +660,13 @@
         },
         "07-card": {
           "src": "assets/images/sadhna-places/07-card.webp",
-          "altHi": "सिद्धपीठ की स्थानापन्न छवि",
-          "altEn": ""
+          "altHi": "सिद्धपीठ की छवि",
+          "altEn": "Image of the Siddhapeeth"
         },
         "09-card": {
           "src": "assets/images/sadhna-places/09-card.webp",
-          "altHi": "सिद्धपीठ साधना कक्ष की स्थानापन्न छवि",
-          "altEn": ""
+          "altHi": "सिद्धपीठ साधना कक्ष की छवि",
+          "altEn": "Image of the Siddhapeeth sadhana chamber"
         },
         "07-card-2": {
           "src": "assets/images/sadhna-places/vatsalyapeeth-entrance.webp",
@@ -675,18 +675,18 @@
         },
         "01-card": {
           "src": "assets/images/sadhna-places/01-card.webp",
-          "altHi": "वात्सल्यपीठ साधना कक्ष की स्थानापन्न छवि",
-          "altEn": ""
+          "altHi": "वात्सल्यपीठ साधना कक्ष की छवि",
+          "altEn": "Image of the Vatsalyapeeth sadhana chamber"
         },
         "06-card": {
           "src": "assets/images/sadhna-places/06-card.webp",
-          "altHi": "मणिद्वीप की स्थानापन्न छवि",
-          "altEn": ""
+          "altHi": "मणिद्वीप की छवि",
+          "altEn": "Image of the Manidweep"
         },
         "05-card": {
           "src": "assets/images/sadhna-places/05-card.webp",
-          "altHi": "मणिद्वीप मिशन केन्द्र की स्थानापन्न छवि",
-          "altEn": ""
+          "altHi": "मणिद्वीप की छवि",
+          "altEn": "Image of the Manidweep"
         }
       },
       "media": {},
