@@ -627,8 +627,18 @@ body.site.hi-home-page .site-header:not(.is-scrolled) .site-brand-logo {
     display: none;
 }
 
+/* Side gutters match .hi-shell at each breakpoint, so the heading never
+   touches the screen edge and lines up with the content below it. */
 .page-hero--plain .page-hero__content {
-    width: min(780px, 100%);
+    width: min(780px, 100% - 48px);
+}
+
+@media (max-width: 900px) {
+    .page-hero--plain .page-hero__content { width: min(720px, 100% - 32px); }
+}
+
+@media (max-width: 640px) {
+    .page-hero--plain .page-hero__content { width: min(560px, 100% - 24px); }
 }
 
 .page-hero--plain h1 {

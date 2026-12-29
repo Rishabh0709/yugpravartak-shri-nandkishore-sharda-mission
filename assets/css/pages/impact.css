@@ -10,7 +10,7 @@
 /* ---- as-of strip, right under the hero ---- */
 .imp-asof {
     margin: 0;
-    padding: 14px 0;
+    padding: 14px 16px;
     border-bottom: 1px solid var(--rule);
     background: var(--surface);
     color: var(--ink-muted);
