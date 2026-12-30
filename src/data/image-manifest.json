@@ -614,27 +614,27 @@
         },
         "04-card": {
           "src": "assets/images/books/04-card.webp",
-          "altHi": "मृत्यु के बाद का अलौकिक संसार पुस्तक का  आवरण",
+          "altHi": "मृत्यु के बाद का अलौकिक संसार पुस्तक का आवरण",
           "altEn": ""
         },
         "06-card": {
           "src": "assets/images/books/06-card.webp",
-          "altHi": "माँ त्रिपुरसुन्दरी के लाडले चक्रधारी पुस्तक का  आवरण",
+          "altHi": "माँ त्रिपुरसुन्दरी के लाडले चक्रधारी पुस्तक का आवरण",
           "altEn": ""
         },
         "01-card-2": {
           "src": "assets/images/books/01-card.webp",
-          "altHi": "मणिद्वीप की एक दीपशिखा पुस्तक का  आवरण",
+          "altHi": "मणिद्वीप की एक दीपशिखा पुस्तक का आवरण",
           "altEn": ""
         },
         "03-card": {
           "src": "assets/images/books/03-card.webp",
-          "altHi": "सिद्धपीठ के ज्योतिपुरुष पुस्तक का  आवरण",
+          "altHi": "सिद्धपीठ के ज्योतिपुरुष पुस्तक का आवरण",
           "altEn": ""
         },
         "05-card": {
           "src": "assets/images/books/05-card.webp",
-          "altHi": "जगत्जननी माँ त्रिपुरसुन्दरी के लाडले पुस्तक का  आवरण",
+          "altHi": "जगत्जननी माँ त्रिपुरसुन्दरी के लाडले पुस्तक का आवरण",
           "altEn": ""
         }
       },
@@ -650,7 +650,7 @@
         },
         "08-card": {
           "src": "assets/images/sadhna-places/08-card.webp",
-          "altHi": "टेकरी माँ मंदिर की  छवि",
+          "altHi": "टेकरी माँ मंदिर की छवि",
           "altEn": ""
         },
         "03-card": {
@@ -685,8 +685,8 @@
         },
         "05-card": {
           "src": "assets/images/sadhna-places/05-card.webp",
-          "altHi": "मणिद्वीप की छवि",
-          "altEn": "Image of the Manidweep"
+          "altHi": "मणिद्वीप मिशन केन्द्र की छवि",
+          "altEn": "Image of the Manidweep mission centre"
         }
       },
       "media": {},
